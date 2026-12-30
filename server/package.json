@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "name":"roam-coordinator",
+  "type":"module",
+  "scripts":{"start":"node index.mjs","test":"node --test test.mjs"},
+  "engines":{"node":">=20"},
+  "dependencies":{"ws":"^8.18.3"}
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#493427"><title>ROAM · Virtual Pet</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./style.css">
+</head><body>
+<canvas id="world" aria-label="Your pet's interactive three-dimensional habitat"></canvas>
+<div id="vignette"></div><div id="particles"></div>
+<main id="hud">
+<header>
+<div class="brand"><img src="./icon.svg" alt="">ROAM</div>
+<button id="home" class="glass pill" data-cmd="rooms"><i data-icon="map"></i><span id="roomname">Mountain Cabin</span><i data-icon="down"></i></button>
+<div class="group">
+<button id="deviceButton" class="glass pill" data-cmd="devices" aria-label="Devices"><i data-icon="devices"></i><span>Devices</span><b></b></button>
+<button id="sound" class="glass circle" data-cmd="sound" aria-label="Turn on sound"><i data-icon="muted"></i></button>
+<button class="glass circle" data-cmd="settings" aria-label="Settings"><i data-icon="settings"></i></button>
+</div></header>
+<button class="glass" id="petcard" data-cmd="profile" aria-label="Pet profile and care">
+<div id="petHeader"><strong id="petname">Maple</strong><small id="level">Lv. 1</small><i data-icon="next"></i></div>
+<div id="mood"><span id="pettype">Red panda</span> <span id="feeling">Happy</span></div>
+<div id="vitals"></div>
+</button>
+<div id="travel" hidden class="glass"><i data-icon="devices"></i><span></span><button class="primary" data-cmd="bring">Call here</button></div>
+<div id="quest" class="glass" hidden><span></span><button data-cmd="stop" aria-label="End activity"><i data-icon="close"></i></button></div>
+<footer><button id="snap" class="glass circle" data-cmd="camera" aria-label="Take photo" title="Take a photo"><i data-icon="camera"></i></button>
+<nav id="dock" aria-label="Pet actions"></nav>
+<button id="fullscreen" class="glass circle" data-cmd="tv" title="TV mode · Hide controls" aria-label="TV mode"><i data-icon="expand"></i></button></footer>
+</main>
+<div id="panelWrap" hidden><aside id="panel" role="dialog" aria-modal="true" aria-labelledby="heading">
+<div id="panelHead"><button class="subcircle" id="back" aria-label="Back" data-cmd="back"><i data-icon="back"></i></button><h1 id="heading"></h1><button class="subcircle" aria-label="Close" data-cmd="close"><i data-icon="close"></i></button></div>
+<div id="body"></div></aside></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="boot"><img src="./icon.svg" alt=""><h1>ROAM</h1><div id="loading">Waking up your world…</div></div>
+<script src="./app.js" defer></script>
+</body></html>
